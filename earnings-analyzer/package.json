@@ -1,0 +1,36 @@
+{
+  "name": "earnings-call-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered earnings call analyzer built with Claude AI + Next.js. Extracts KPIs, scores sentiment, identifies risks, and generates analyst-grade questions from any earnings transcript.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "earnings-call",
+    "ai",
+    "claude",
+    "anthropic",
+    "nextjs",
+    "fintech",
+    "llm",
+    "sentiment-analysis"
+  ],
+  "author": "",
+  "license": "MIT"
+}
